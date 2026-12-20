@@ -1,4 +1,7 @@
-"""One Line From a Houseplant That Has Given Up."""
+"""One Line From a Houseplant That Has Given Up.
+
+Writes the single spoken line to /output/entry.txt (UTF-8, one line).
+"""
 
 LINE = "Don't rush — I've adjusted to being watered on the 'oh no, the plant!' schedule, and the dust on my leaves gets more sun than I do."
 
